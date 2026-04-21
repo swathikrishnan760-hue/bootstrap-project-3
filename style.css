@@ -1,0 +1,194 @@
+/* --- 1. THE ANTI-DANCE RESET --- */
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Hard lock on horizontal scroll */
+}
+
+/* Fix Bootstrap Row Overflow */
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- 2. SECTION STYLING --- */
+.section-padding {
+    padding: 60px 0;
+}
+
+.navbar {
+    background: radial-gradient(#fff, #ffd6d6);
+}
+
+.logo-img {
+    width: 120px; /* Fixed width stops navbar jumping */
+}
+
+.hero {
+    background: radial-gradient(#fff, #ffd6d6);
+    padding: 40px 0;
+}
+
+.bi-star-fill, .bi-star-half {
+    color: orange;
+}
+
+.test-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card:hover{
+transform: translateY(-10px);
+transition: transform .3s ease;
+}
+
+.brand-icon{
+    filter: grayscale(100%);
+    padding: 10px;
+    opacity: 0.6;
+    transition: .3s;
+}
+.brand-icon:hover{
+    filter: grayscale(0%);
+    opacity: 1;
+}
+.footer{
+    background: #000 !important;
+    color: #8a8a8a !important;
+}
+
+.footer h3{
+    color: #fff;
+    margin-bottom: 20px;
+
+}
+.footer ul li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer ul li:hover {
+    color: #fff; /* Hover-la highlight aagum */
+}
+
+.app-logo img{
+cursor: pointer;
+}
+
+/* product details */
+select{
+    padding: 10px;
+    border: 1px solid #ff523b;
+}
+select:focus{
+    outline: none;
+}
+.page-btn{
+    margin: 0 auto;
+}
+.page-btn span{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ff523b;
+    padding: 10px;
+    text-align: center;
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+
+
+}
+.page-btn span:hover{
+    background: #ff523b;
+    color: #fff;
+}
+
+
+
+/* --- 3. RESPONSIVE QUERIES --- */
+
+/* For Tablets and Desktop (Larg
+er than 992px) */
+@media (min-width: 992px) {
+    .section-padding {
+        padding: 100px 0;
+    }
+    
+    .hero h1 {
+        font-size: 4rem;
+        line-height: 1.2;
+    }
+
+    .product-card:hover {
+        transform: translateY(-10px);
+        transition: 0.3s ease;
+    }
+    .footer {
+        padding: 80px 0;
+    }
+}
+
+/* For Mobile (Smaller than 768px) */
+@media (max-width: 767px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .section-padding {
+        padding: 40px 0;
+    }
+
+    /* Prevents the 'Exclusive' image from taking too much space */
+    .offer img {
+        padding: 10px !important;
+    }
+    .brand-icon{
+      max-width: 80px;
+      margin: 0 auto;
+      display: block;
+    }
+    .footer{
+        text-align: center;
+    }
+
+    .footer-col-1, .footer-col-2 {
+        margin-bottom: 40px; /* Sections-ku naduvula spacing */
+    }
+
+    .footer-col-3, .footer-col-4 {
+        margin-bottom: 20px;
+    }    
+    .app-logo {
+        flex-direction: column; /* Mobile-la store logos stack aagum */
+        align-items: center;
+    }
+
+}
+
+/* For Very Small Screens */
+@media (max-width: 480px) {
+    .navbar-brand img {
+        width: 100px;
+    }
+    .brand .row{
+        gap: 15px 0;
+    }
+}
